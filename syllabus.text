@@ -1,0 +1,146 @@
+3-MONTH LEARNING PLAN FOR PRODUCT-BASED COMPANIES
+==================================================
+
+Primary technology chosen: JAVA
+Reason: Java is widely used by product companies (Amazon, Google, Microsoft, Uber, Flipkart, etc.), has strong backend ecosystem (Spring Boot), and is excellent for proving DSA/coding interview skills.
+
+Assumed effort: 2 to 3 hours per day, 6 days per week.
+Goal after 3 months: Clear coding rounds, explain projects confidently, and solve basic-to-medium system design questions.
+
+--------------------------------------------------
+MONTH 1 - FOUNDATIONS + DSA BASE + CORE JAVA
+--------------------------------------------------
+
+Week 1: Setup and programming basics
+- Install JDK 17 or 21, IntelliJ IDEA / VS Code, Git, MySQL/PostgreSQL.
+- Java basics: syntax, data types, operators, loops, conditionals, methods, arrays, strings.
+- Practice: 20 easy Java programs (pattern printing, string operations, array operations).
+- DSA start: complexity analysis (Big-O), time vs space, basic recursion.
+- Deliverable: 20 programs pushed to GitHub.
+
+Week 2: Object-Oriented Programming (OOP)
+- Classes, objects, constructors, inheritance, polymorphism, abstraction, encapsulation.
+- Interfaces, abstract classes, static/final, packages, exception handling.
+- DSA: Arrays and Strings - prefix sum, two pointers, sliding window basics.
+- Practice: 15 easy problems + 5 medium problems.
+- Deliverable: One small OOP project (e.g., Library Management System console app).
+
+Week 3: Linear data structures
+- Java Collections Framework: List, Set, Map, Queue, Stack, HashMap, HashSet.
+- Generics, equals/hashCode, Comparable/Comparator.
+- DSA: Linked lists, stacks, queues, deque.
+- Practice: 20 easy/medium problems (linked list reverse, valid parentheses, queue using stack).
+- Deliverable: 25 total DSA problems solved.
+
+Week 4: Sorting, searching, and recursion
+- Sorting: bubble, selection, insertion, merge, quick; Java Arrays.sort / Collections.sort.
+- Binary search and its variants.
+- Recursion: base case, backtracking introduction.
+- Practice: 25 problems (search in rotated array, merge intervals, subsets).
+- Deliverable: Monthly revision notes + 50 total DSA problems solved.
+
+--------------------------------------------------
+MONTH 2 - INTERMEDIATE DSA + SQL + SPRING BOOT
+--------------------------------------------------
+
+Week 5: Hashing and greedy algorithms
+- HashMap/HashSet internals at high level, collision handling concept.
+- Greedy: activity selection, minimum coins, assign cookies.
+- Practice: 20 problems.
+- SQL basics: SELECT, WHERE, JOIN, GROUP BY, ORDER BY, LIMIT.
+- Deliverable: 70 total DSA problems solved.
+
+Week 6: Trees and heaps
+- Binary trees, BST, traversals (inorder, preorder, postorder, level order).
+- Heap / PriorityQueue in Java, top-K elements.
+- Practice: 20 problems (validate BST, level order, kth largest).
+- Deliverable: 90 total DSA problems solved.
+
+Week 7: Graphs
+- BFS, DFS, adjacency list/matrix, cycle detection, shortest path (BFS), connected components.
+- Practice: 15 problems (number of islands, course schedule, word ladder).
+- Spring Boot start: REST API basics, @RestController, @GetMapping, @PostMapping.
+- Deliverable: Simple REST API for a "Task Manager" with in-memory data.
+
+Week 8: Dynamic Programming (DP)
+- Recursion -> memoization -> tabulation.
+- 1D DP, 2D DP, classic problems: Fibonacci, climbing stairs, coin change, LCS, knapsack.
+- Practice: 15 DP problems.
+- Database integration: JDBC or Spring Data JPA with MySQL/PostgreSQL.
+- Deliverable: 120 total DSA problems solved + REST API connected to a database.
+
+--------------------------------------------------
+MONTH 3 - ADVANCED DSA + SYSTEM DESIGN + INTERVIEW READINESS
+--------------------------------------------------
+
+Week 9: Advanced DSA and problem-solving speed
+- Trie, disjoint set (Union-Find), segment tree basics.
+- Advanced graph: Dijkstra, topological sort.
+- Timed practice: 3 problems per day, 45 minutes each.
+- Practice: 15 advanced problems.
+- Deliverable: 135 total DSA problems solved.
+
+Week 10: System Design fundamentals
+- Scalability, availability, consistency, load balancer, caching, database replication/sharding.
+- Design basics: URL shortener, rate limiter, news feed, chat system.
+- Learn to state assumptions, estimate traffic/storage, draw high-level and low-level design.
+- Deliverable: Write designs for 3 systems (URL shortener, rate limiter, notification service).
+
+Week 11: Project polish + behavioral preparation
+- Complete "Task Manager" / "URL Shortener" backend project with:
+  - Spring Boot REST APIs
+  - MySQL/PostgreSQL
+  - Basic authentication (JWT)
+  - Docker (optional but recommended)
+  - GitHub README with architecture diagram and API list
+- Behavioral questions: STAR method (Situation, Task, Action, Result).
+- Prepare answers for: "Tell me about yourself", project explanation, conflict handling, leadership.
+- Deliverable: GitHub repo ready to show in interviews.
+
+Week 12: Mock interviews and revision
+- 4 to 6 mock coding interviews per week (peer or platform).
+- Revise weak topics from months 1 and 2.
+- Re-solve 20 previously failed problems without hints.
+- Practice explaining code while solving.
+- Resume review: highlight DSA count, project, Java/Spring Boot, SQL, system design.
+- Deliverable: 150 to 180 DSA problems solved, 3 system designs, 1 solid project, 10+ mock interviews.
+
+--------------------------------------------------
+DAILY ROUTINE TEMPLATE (2.5 HOURS)
+--------------------------------------------------
+
+- 30 min  : Theory / video / notes for one topic
+- 60 min  : Code implementation in Java
+- 45 min  : DSA problem solving on paper first, then code
+- 20 min  : Revision of previous problems / flashcards
+- 10 min  : Log progress (problems solved, concepts learned, doubts)
+
+--------------------------------------------------
+RECOMMENDED RESOURCES
+--------------------------------------------------
+
+- DSA practice: LeetCode, GeeksforGeeks, HackerRank
+- Java: Oracle Java Docs, JavaBrains on YouTube
+- Spring Boot: Spring Initializr, official Spring guides
+- System Design: Educative "Grokking the System Design Interview", systemdesign.io
+- SQL: SQLZoo, LeetCode Database problems
+- Resume / interview: GitHub README examples,InterviewBit/PrepBytes mock interviews
+
+--------------------------------------------------
+SUCCESS CHECKLIST BEFORE INTERVIEWS
+--------------------------------------------------
+
+[ ] 150+ DSA problems solved with explanation notes
+[ ] Can explain time/space complexity confidently
+[ ] Strong in Java OOP, collections, exceptions, multithreading basics
+[ ] One GitHub project with Spring Boot + SQL + README
+[ ] Comfortable with 3 system design case studies
+[ ] 10+ mock interviews completed
+[ ] Behavioral answers prepared using STAR method
+[ ] Resume tailored to product-based roles (impact-focused bullets)
+
+--------------------------------------------------
+NOTE
+--------------------------------------------------
+
+If you prefer another technology (Python, C++, JavaScript/Node.js), keep the same 3-month structure and replace only the language/framework weeks. DSA + system design + one solid project is the core formula for product-based company interviews.
